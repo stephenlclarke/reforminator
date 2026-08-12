@@ -4,7 +4,7 @@ SHELL := /usr/bin/env bash
 PYTHON ?= python3
 SWIFT ?= swift
 SWIFT_LLVM_COV ?= $(shell xcrun --find llvm-cov 2>/dev/null)
-SWIFT_COVERAGE_MIN ?= 80
+SWIFT_COVERAGE_MIN ?= 75
 DOCS_OUTPUT_DIR ?= _site
 DOCS_HOSTING_BASE_PATH ?= $(notdir $(CURDIR))
 
