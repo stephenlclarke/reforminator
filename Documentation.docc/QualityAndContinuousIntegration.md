@@ -1,0 +1,26 @@
+# Quality and Continuous Integration
+
+Generate coverage, run SonarCloud analysis, and publish this documentation.
+
+## Code coverage
+
+`make coverage` runs the Swift tests with instrumentation and writes both `coverage.lcov` for local tooling and `coverage.xml` in SonarQube's generic coverage format. `make coverage-check` applies the repository's current 80% line-coverage floor to the unit-testable core.
+
+The measured baseline is 81.35%. It includes the model, transformation, suggestion-decoding, protected-content, Codex process, and document-state code. SwiftUI rendering and adapters that require live Apple frameworks, Keychain, imported files, or the OpenAI network are excluded from the percentage but are still compiled in CI. The threshold is below the project's 90% target while those adapters acquire injectable boundaries and deterministic tests; the intended follow-up is to add those tests and raise the floor rather than add percentage-only tests.
+
+## SonarCloud
+
+The `CI and SonarCloud` workflow uploads the generic coverage report to the `stephenlclarke_reforminator` SonarCloud project. Pull requests from forks cannot access the repository token and therefore still run tests and coverage but safely skip the external scan.
+
+For a local authenticated scan:
+
+```bash
+export SONAR_TOKEN="..."
+make sonar
+```
+
+The token remains an environment value and is not written to project files.
+
+## GitHub Pages
+
+The `Documentation` workflow builds this DocC catalog for every pull request. A push to the repository's configured default branch additionally packages the static output and deploys it through GitHub Pages. The workflow derives the hosting base path from the repository name, so links remain correct if the default branch changes.
