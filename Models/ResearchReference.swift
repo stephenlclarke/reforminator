@@ -2,6 +2,7 @@ import Foundation
 
 struct ResearchReference: Identifiable, Equatable, Sendable {
     enum Usage: String, Sendable {
+        case namingInspiration = "Naming inspiration"
         case designInfluence = "Design influence"
         case backgroundOnly = "Background only"
     }
@@ -15,6 +16,15 @@ struct ResearchReference: Identifiable, Equatable, Sendable {
     let url: URL
 
     static let reformReferences: [ResearchReference] = [
+        ResearchReference(
+            id: "doofenshmirtz-inators",
+            title: "List of Doofenshmirtz's Schemes and Inventions",
+            authors: "Phineas and Ferb Wiki contributors",
+            publication: "Project naming",
+            relevance: "The project's name, Reforminator, is a playful reference to Dr. Heinz Doofenshmirtz's habit of naming his inventions with the “-inator” suffix.",
+            usage: .namingInspiration,
+            url: URL(string: "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://phineasandferb.fandom.com/wiki/List_of_Doofenshmirtz%2527s_schemes_and_inventions&ved=2ahUKEwjF9bPA_5uWAxW9a_EDHbB_J8MQFnoECCMQAQ&usg=AOvVaw2Eyz_YbplbiGKD1-PXwI_n")!
+        ),
         ResearchReference(
             id: "waterpark",
             title: "Watermark under Fire: A Robustness Evaluation of LLM Watermarking",

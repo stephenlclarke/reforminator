@@ -2,6 +2,13 @@
 
 Review the primary research that informed Reform's visible, selective, and quality-oriented editing design.
 
+## Naming inspiration
+
+The Reforminator project name is a playful reference to
+[Dr. Heinz Doofenshmirtz's “-inator” inventions](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://phineasandferb.fandom.com/wiki/List_of_Doofenshmirtz%2527s_schemes_and_inventions&ved=2ahUKEwjF9bPA_5uWAxW9a_EDHbB_J8MQFnoECCMQAQ&usg=AOvVaw2Eyz_YbplbiGKD1-PXwI_n).
+This is naming inspiration only and did not influence the app's technical or
+research design.
+
 ## Design influences
 
 - [Watermark under Fire: A Robustness Evaluation of LLM Watermarking](https://aclanthology.org/2025.findings-emnlp.1148/) informed the taxonomy used to separate lexical, sentence-level, and broader transformations.

@@ -71,7 +71,10 @@ final class DocumentStoreTests: XCTestCase {
     func testResearchReferencesAreCompleteUniqueAndSecure() {
         let references = ResearchReference.reformReferences
 
-        XCTAssertEqual(references.count, 6)
+        XCTAssertEqual(references.count, 7)
+        XCTAssertEqual(references.first?.id, "doofenshmirtz-inators")
+        XCTAssertEqual(references.first?.usage, .namingInspiration)
+        XCTAssertTrue(references.first?.relevance.contains("Reforminator") == true)
         XCTAssertEqual(Set(references.map(\.id)).count, references.count)
         XCTAssertEqual(Set(references.map(\.url)).count, references.count)
         XCTAssertTrue(references.allSatisfy { reference in

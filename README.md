@@ -62,7 +62,7 @@ make sonar                # Generate coverage and run the authenticated SonarClo
 
 `make sonar` reads `SONAR_TOKEN`, falling back to `SONAR_TOKEN_PERSONAL`, without writing either value to disk. The SonarCloud project is [stephenlclarke_reforminator](https://sonarcloud.io/project/overview?id=stephenlclarke_reforminator).
 
-API and product documentation is generated from the `Documentation.docc` catalog on every pull request and push. The static site is retained as a workflow artifact. When the repository is public, the default-branch workflow also publishes it to [GitHub Pages](https://stephenlclarke.github.io/reforminator/); the current private-repository plan does not support Pages.
+API and product documentation is generated from the `Documentation.docc` catalog on every pull request and push. The static site is retained as a workflow artifact, and the default-branch workflow publishes it to [GitHub Pages](https://stephenlclarke.github.io/reforminator/).
 
 ```bash
 make docs                 # Generate the static site in _site
@@ -95,7 +95,10 @@ directly readable text.
 ## Research references
 
 The **Reform > About Reform** window contains the primary sources and explains
-their relationship to the product. The quality and review design was informed
+their relationship to the product. Its first reference explains that the
+Reforminator project name is a playful nod to
+[Dr. Heinz Doofenshmirtz's “-inator” inventions](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://phineasandferb.fandom.com/wiki/List_of_Doofenshmirtz%2527s_schemes_and_inventions&ved=2ahUKEwjF9bPA_5uWAxW9a_EDHbB_J8MQFnoECCMQAQ&usg=AOvVaw2Eyz_YbplbiGKD1-PXwI_n).
+The quality and review design was informed
 by [Watermark under Fire](https://aclanthology.org/2025.findings-emnlp.1148/),
 [SIRA](https://proceedings.mlr.press/v267/cheng25c.html),
 [Watermark Smoothing Attacks](https://aclanthology.org/2025.findings-emnlp.264/),

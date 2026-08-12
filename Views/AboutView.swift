@@ -10,10 +10,10 @@ struct AboutView: View {
             researchBoundary
 
             VStack(alignment: .leading, spacing: 6) {
-                Text("Research references")
+                Text("References")
                     .font(.title2.bold())
 
-                Text("These are the papers reviewed while shaping Reform. Each entry states exactly how it relates to the app.")
+                Text("The first entry explains the Reforminator name; the remaining papers document the research reviewed while shaping Reform.")
                     .foregroundStyle(.secondary)
             }
 
@@ -90,7 +90,7 @@ private struct ResearchReferenceRow: View {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text(reference.usage.rawValue.uppercased())
                     .font(.caption2.weight(.semibold))
-                    .foregroundStyle(reference.usage == .designInfluence ? Color.accentColor : Color.secondary)
+                    .foregroundStyle(reference.usage == .backgroundOnly ? Color.secondary : Color.accentColor)
                 Spacer()
                 Text(reference.publication)
                     .font(.caption)
