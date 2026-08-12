@@ -48,7 +48,7 @@ jobs:
   upload-pages-artifact:
     name: Upload GitHub Pages artifact
     needs: build
-    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && github.event.repository.visibility == 'public'
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -75,7 +75,7 @@ jobs:
   deploy:
     name: Deploy GitHub Pages
     needs: upload-pages-artifact
-    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && github.event.repository.visibility == 'public'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

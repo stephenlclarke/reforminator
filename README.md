@@ -62,7 +62,7 @@ make sonar                # Generate coverage and run the authenticated SonarClo
 
 `make sonar` reads `SONAR_TOKEN`, falling back to `SONAR_TOKEN_PERSONAL`, without writing either value to disk. The SonarCloud project is [stephenlclarke_reforminator](https://sonarcloud.io/project/overview?id=stephenlclarke_reforminator).
 
-API and product documentation is generated from the `Documentation.docc` catalog and published to [GitHub Pages](https://stephenlclarke.github.io/reforminator/) from the repository's default branch.
+API and product documentation is generated from the `Documentation.docc` catalog on every pull request and push. The static site is retained as a workflow artifact. When the repository is public, the default-branch workflow also publishes it to [GitHub Pages](https://stephenlclarke.github.io/reforminator/); the current private-repository plan does not support Pages.
 
 ```bash
 make docs                 # Generate the static site in _site

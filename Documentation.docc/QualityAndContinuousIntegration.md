@@ -23,4 +23,4 @@ The token remains an environment value and is not written to project files.
 
 ## GitHub Pages
 
-The `Documentation` workflow builds this DocC catalog for every pull request. A push to the repository's configured default branch additionally packages the static output and deploys it through GitHub Pages. The workflow derives the hosting base path from the repository name, so links remain correct if the default branch changes.
+The `Documentation` workflow builds this DocC catalog for every pull request and push. A default-branch build packages and retains the static output as a workflow artifact. When the repository is public, it additionally deploys that artifact through GitHub Pages; the current private-repository plan does not support Pages. The workflow derives the hosting base path from the repository name, so links remain correct if the default branch changes.
