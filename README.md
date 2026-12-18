@@ -1,5 +1,6 @@
 # Reform
 
+[![Platform: macOS 14+](https://img.shields.io/badge/apple-macOS%2014%2B-lightgrey?logo=apple&logoColor=white)](#run-locally)
 [![CI and SonarCloud](https://github.com/stephenlclarke/reforminator/actions/workflows/ci.yml/badge.svg)](https://github.com/stephenlclarke/reforminator/actions/workflows/ci.yml)
 [![Documentation](https://github.com/stephenlclarke/reforminator/actions/workflows/docs.yml/badge.svg)](https://github.com/stephenlclarke/reforminator/actions/workflows/docs.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_reforminator&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_reforminator)
